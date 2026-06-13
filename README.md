@@ -1,31 +1,39 @@
-# Hi there, I'm Chun 👋
+# Hi, I'm Jack 👋
 
-### 🚀 Software Engineer | Java Backend Specialist | Infrastructure
+## Full-Stack Developer | Java · React · TypeScript
 
-I am a **Software Engineer** at **Bank of China (Hong Kong)**, specializing in building high-availability backend systems and enterprise-grade automation solutions. My professional focus is on leveraging **Java** and modern microservices architecture to drive efficiency and reliability in mission-critical environments.
-
----
-
-## 🛠️ Core Tech Stack
-
-- **Languages:** Java (EE), TypeScript, JavaScript, SQL, Dart
-- **Frameworks:** Spring Boot 3, React, Flutter
-- **Data:** Oracle SQL, PostgreSQL, MySQL, Redis, NoSQL (Firebase)
-- **Infrastructure:** Docker, IBM WebSphere, IronPort Gateway, Git/SVN
-- **Specialty:** RESTful API Design, AI-Assisted Development, Web Automation
+I'm a developer based in Hong Kong with 1+ years of 
+experience building web applications in public sector 
+and banking environments. Currently working at Bank of 
+China (HK) while actively developing AssetPulse, a 
+personal finance tracking project.
 
 ---
 
-## 🏗️ Key Engineering Projects
+## 🛠 Tech Stack
 
-### 📈 [AssetPulse](https://github.com/87Unlimited/AssetPulse)
-**High-Concurrency Asset Monitoring System**
-- **Architecture:** Built with **Spring Boot 4.0.5** and **Java 21** to handle real-time data ingestion and processing.
-- **Focus:** Ensures data integrity and low-latency alerting via optimized database indexing and asynchronous notification logic.
-- **Goal:** Delivering a robust, financial-grade monitoring platform.
+- **Languages:** Java, TypeScript, JavaScript, Dart, SQL
+- **Frameworks:** Spring Boot, React, Flutter
+- **Databases:** PostgreSQL, Oracle SQL, Firebase
+- **Tools:** Docker, Git, GitHub Actions, Linux
 
 ---
 
-## 📫 Contact & Professional Networks
-- 💼 [LinkedIn](https://www.linkedin.com/in/jack-chung-a81768213)
-- 🏢 Current: **Bank of China (Hong Kong)**
+## 📌 Projects
+
+### [AssetPulse](https://github.com/87Unlimited/AssetPulse)
+A personal investment portfolio tracker built with 
+Java 21 + Spring Boot and React 19 + TypeScript. 
+Connects to real-time market data from Futu and 
+Binance APIs. Built with PostgreSQL and Docker.
+
+### [Travel Assistant](https://github.com/87Unlimited/travel-assistant)
+A cross-platform travel planning app built with 
+Flutter. Integrates Google Maps, Firebase backend, 
+and biometric authentication.
+
+---
+
+## 📫 Contact
+- Email: chun0911@outlook.com
+- LinkedIn: linkedin.com/in/jack-chung-a81768213
